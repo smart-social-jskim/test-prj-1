@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>테트리스</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="side-panel left-panel">
+            <h3>다음 블록</h3>
+            <canvas id="next-piece" width="120" height="120"></canvas>
+        </div>
+        <div class="main-board">
+            <canvas id="board" width="300" height="600"></canvas>
+            <div id="game-over" class="game-over hidden">
+                <h2>게임 오버</h2>
+                <button id="restart-btn">다시 시작</button>
+            </div>
+        </div>
+        <div class="side-panel right-panel">
+            <div class="score-section">
+                <h3>점수</h3>
+                <p id="score">0</p>
+            </div>
+            <div class="level-section">
+                <h3>레벨</h3>
+                <p id="level">1</p>
+            </div>
+            <div class="lines-section">
+                <h3>라인</h3>
+                <p id="lines">0</p>
+            </div>
+            <div class="controls-section">
+                <h3>조작법</h3>
+                <ul>
+                    <li>← → 이동</li>
+                    <li>↓ 빠르게</li>
+                    <li>↑ 회전</li>
+                    <li>Space 드롭</li>
+                    <li>P 일시정지</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
